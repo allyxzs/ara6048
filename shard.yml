@@ -1,0 +1,10 @@
+name: ara6048
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Safety & Lighting Chronicler — Diary of incidents and requests to city hall (ARA 6048, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6048:
+    main: src/main.cr
