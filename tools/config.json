@@ -1,0 +1,33 @@
+{
+ "n": 6048,
+ "name": "Safety & Lighting Chronicler",
+ "function": "Diary of incidents and requests to city hall",
+ "palette": "#50fa7b",
+ "layout": "rail",
+ "port": 60480,
+ "defaults": [
+  82.0,
+  20.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  61.5,
+  6.15,
+  50.5,
+  25.0
+ ],
+ "inputs": [
+  "City events to record (lighting points and routes)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 104 V44 M60 44 q0-18 22-18\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"34\" r=\"10\" fill=\"none\" stroke=\"#50fa7b\" stroke-width=\"6\"/><path d=\"M40 104 h40 M78 58 l-8 10 M92 60 l-2 12 M102 50 l-10 6\" stroke=\"#50fa7b\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
